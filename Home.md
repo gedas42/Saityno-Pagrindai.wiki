@@ -3,6 +3,9 @@
 
 #### Projekto „City library“ ataskaita
 
+Entities
+
+Miestas->Biblioteka->Knyga
 
 ### 1.	Sprendžiamo uždavinio aprašymas
 
